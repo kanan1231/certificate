@@ -1,0 +1,116 @@
+/* Wrapper */
+.manage-wrapper {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+  background: linear-gradient(135deg, #1a1a1a, #2a2a2a);
+  /* min-height: 100vh; */
+}
+
+/* Card */
+.manage-card {
+  background: #1f1f1f;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  width: 100%;
+  /* max-width: 1000px; */
+  border: 1px solid #d4af37;
+}
+
+/* Title */
+.manage-title {
+  color: #d4af37;
+  font-size: 28px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+}
+
+/* Table */
+.certificate-table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #f5f5f5;
+}
+
+.certificate-table th {
+  background: #d4af37;
+  color: #1a1a1a;
+  padding: 12px;
+  font-size: 15px;
+  text-align: left;
+}
+
+.certificate-table td {
+  padding: 12px;
+  border-bottom: 1px solid #444;
+}
+
+/* Input fields */
+.input-field {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #d4af37;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #f5f5f5;
+  font-size: 14px;
+}
+
+.input-field:focus {
+  outline: none;
+  border-color: #ffd700;
+  background: #333;
+}
+
+/* Buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Specific Button Styles */
+.btn-edit {
+  background: #d4af37;
+  color: #1a1a1a;
+}
+.btn-edit:hover {
+  background: #ffd700;
+}
+
+.btn-delete {
+  background: #a83232;
+  color: #fff;
+}
+.btn-delete:hover {
+  background: #e63946;
+}
+
+.btn-save {
+  background: #28a745;
+  color: #fff;
+}
+.btn-save:hover {
+  background: #34d058;
+}
+
+.btn-cancel {
+  background: #555;
+  color: #fff;
+}
+.btn-cancel:hover {
+  background: #777;
+}

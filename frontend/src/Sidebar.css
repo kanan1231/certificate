@@ -1,0 +1,89 @@
+
+/* Navbar Container */
+.navbar {
+  width: 100%;
+  background: linear-gradient(135deg, #2d2d2d, #1b1b1b);
+  box-shadow: 0 2px 15px rgba(255, 215, 0, 0.15);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 30px;
+  
+}
+
+/* Left section (links + brand) */
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.navbar .brand {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffd700;
+  text-decoration: none;
+  margin-right: 25px;
+}
+
+/* Navbar links */
+.navbar a {
+  text-decoration: none;
+  color: #f0e6c9;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s ease;
+  padding: 6px 10px;
+  border-radius: 8px;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+  background-color: rgba(255, 215, 0, 0.1);
+}
+
+/* Active link (if you apply) */
+.navbar a.active {
+  background-color: rgba(255, 215, 0, 0.15);
+  border: 1px solid #ffd700;
+  color: #ffd700;
+  font-weight: 600;
+}
+
+/* Right section (Logout/Login) */
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.logout-btn {
+  background: linear-gradient(45deg, #b8860b, #ffd700);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  color: #1b1b1b;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: linear-gradient(45deg, #ffd700, #ffcc33);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(255, 215, 0, 0.4);
+}
+
+.login-link {
+  text-decoration: none;
+  background: transparent;
+  border: 1px solid #ffd700;
+  padding: 7px 16px;
+  border-radius: 10px;
+  color: #ffd700;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.login-link:hover {
+  background-color: rgba(255, 215, 0, 0.1);
+}
